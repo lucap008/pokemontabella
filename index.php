@@ -46,8 +46,6 @@
             ];
         }
     }
-
-    // 4. Chiusura del file
     fclose($file);
     ?>
 
@@ -55,7 +53,6 @@
         <thead>
             <tr>
                 <?php
-                // Ciclo for per stampare le intestazioni lette dal CSV
                 $numHeaders = count($headers);
                 for ($i = 0; $i < $numHeaders; $i++) {
                     echo "<th>" . htmlspecialchars($headers[$i]) . "</th>";
@@ -65,7 +62,6 @@
         </thead>
         <tbody>
             <?php
-            // Ciclo for per stampare tutte le righe dei dati
             $numRows = count($data);
             for ($i = 0; $i < $numRows; $i++) {
                 echo "<tr>";
