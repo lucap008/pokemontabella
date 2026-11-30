@@ -47,42 +47,8 @@
         }
     }
     fclose($file);
+    var_dump($data)
     ?>
-
-    <table>
-        <thead>
-            <tr>
-                <?php
-                $numHeaders = count($headers);
-                for ($i = 0; $i < $numHeaders; $i++) {
-                    echo "<th>" . htmlspecialchars($headers[$i]) . "</th>";
-                }
-                ?>
-            </tr>
-        </thead>
-        <tbody>
-            <?php
-            $numRows = count($data);
-            for ($i = 0; $i < $numRows; $i++) {
-                echo "<tr>";
-                echo "<td>" . $data[$i]['#'] . "</td>";
-                echo "<td>" . htmlspecialchars($data[$i]['Name']) . "</td>";
-                echo "<td>" . htmlspecialchars($data[$i]['Type 1']) . "</td>";
-                echo "<td>" . htmlspecialchars($data[$i]['Type 2']) . "</td>";
-                echo "<td>" . $data[$i]['Total'] . "</td>";
-                echo "<td>" . $data[$i]['HP'] . "</td>";
-                echo "<td>" . $data[$i]['Attack'] . "</td>";
-                echo "<td>" . $data[$i]['Defense'] . "</td>";
-                echo "<td>" . $data[$i]['Sp. Atk'] . "</td>";
-                echo "<td>" . $data[$i]['Sp. Def'] . "</td>";
-                echo "<td>" . $data[$i]['Speed'] . "</td>";
-                echo "<td>" . $data[$i]['Generation'] . "</td>";
-                echo "<td>" . $data[$i]['Legendary'] . "</td>";
-                echo "</tr>";
-            }
-            ?>
-        </tbody>
-    </table>
 
 </body>
 </html>
